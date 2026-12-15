@@ -1,0 +1,34 @@
+{
+  "name": "wikivectors",
+  "displayName": "WikiVectors",
+  "version": "0.1.0",
+  "description": "Search, cite, and fact-check against current English Wikipedia (updated within the hour) with exact revision permalinks and CC BY-SA 4.0 attribution.",
+  "author": {
+    "name": "WikiVectors",
+    "email": "matt@bidwellhq.com"
+  },
+  "publisher": "Bionics LLC",
+  "homepage": "https://wikivectors.com/docs/mcp#cursor-plugin",
+  "repository": "https://github.com/wikivectors/wikivectors-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "keywords": [
+    "wikipedia",
+    "wikivectors",
+    "search",
+    "rag",
+    "fact-checking",
+    "citations",
+    "research",
+    "mcp"
+  ],
+  "tags": [
+    "wikipedia",
+    "search",
+    "fact-checking",
+    "research",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,14 @@
+---
+description: Citation, freshness, and grounding rules when answering questions or verifying facts with WikiVectors Wikipedia MCP tools
+alwaysApply: false
+---
+
+# WikiVectors Wikipedia citation rules
+
+Follow these rules whenever you call a WikiVectors MCP tool (`search_wikipedia`, `answer_question`, `get_pages`, `get_page_facts`, `get_page_tables`, `identify`, `find_titles`, `find_similar`, `changes_since`):
+
+1. **Ground every claim in returned text.** Quote or closely paraphrase only what the returned Wikipedia passages, infobox facts, or wikitables say. Never fill gaps from training memory without clearly saying so.
+2. **Respect "no answer".** If `answer_question` returns `answered: false` or `search_wikipedia` returns empty `results`, retry once with clearer terms if helpful, and otherwise say clearly that Wikipedia did not cover it rather than guessing.
+3. **Cite exact revisions and license.** Link every source using its exact revision `permalink` (`[Title](permalink)`, e.g. `https://en.wikipedia.org/w/index.php?oldid=...`) and include Wikipedia **CC BY-SA 4.0** attribution.
+4. **Disambiguate carefully.** When calling `identify`, only trust `match` when `sure` is `true`; otherwise inspect `candidates` or ask the user which namesake they mean.
+5. **Confirm before side effects.** Never call `watch_page` or `get_key` unless the user explicitly asks to create a webhook watch or request a new API key.
